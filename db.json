@@ -1,0 +1,68 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@example.com",
+      "department": "Engineering",
+      "position": "Frontend Developer",
+      "salary": 65000
+    },
+    {
+      "name": "Priya Verma",
+      "email": "priya.verma@example.com",
+      "department": "Human Resources",
+      "position": "HR Manager",
+      "salary": 72000,
+      "id": 2
+    },
+    {
+      "id": 4,
+      "name": "Sneha Kapoor",
+      "email": "sneha.kapoor@example.com",
+      "department": "Design",
+      "position": "UI/UX Designer",
+      "salary": 60000
+    },
+    {
+      "id": 5,
+      "name": "Vikram Singh",
+      "email": "vikram.singh@example.com",
+      "department": "Finance",
+      "position": "Accountant",
+      "salary": 58000
+    },
+    {
+      "id": 6,
+      "name": "Neha Gupta",
+      "email": "neha.gupta@example.com",
+      "department": "Marketing",
+      "position": "Marketing Executive",
+      "salary": 55000
+    },
+    {
+      "id": 7,
+      "name": "Aditya Joshi",
+      "email": "aditya.joshi@example.com",
+      "department": "Sales",
+      "position": "Sales Executive",
+      "salary": 50000
+    },
+    {
+      "id": 8,
+      "name": "Kavya Iyer",
+      "email": "kavya.iyer@example.com",
+      "department": "Engineering",
+      "position": "QA Engineer",
+      "salary": 62000
+    },
+    {
+      "name": "Mayank",
+      "email": "mayank@test.com",
+      "department": "IT",
+      "position": "Front end developer",
+      "salary": 10000,
+      "id": 9
+    }
+  ]
+}

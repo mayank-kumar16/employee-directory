@@ -1,70 +1,167 @@
-# Getting Started with Create React App
+# Employee Directory
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern Employee Management System built with React that demonstrates CRUD operations, React Router, REST APIs, and a clean project architecture.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Preview
 
-### `npm start`
+Employee Directory allows users to:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- View all employees
+- View employee details
+- Add new employees
+- Edit existing employees
+- Delete employees
+- View dashboard statistics
+- Navigate using React Router
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Dashboard with employee statistics
+- Department-wise employee overview
+- Employee listing
+- Employee details page
+- Add Employee
+- Edit Employee
+- Delete Employee
+- Responsive layout
+- Loading state
+- Error handling
+- REST API integration using JSON Server
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Tech Stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- React
+- React Router DOM
+- JavaScript (ES6+)
+- Fetch API
+- JSON Server
+- Tailwind CSS
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## Project Structure
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```text
+src/
+│
+├── components/
+│   ├── Layout.jsx
+│   ├── Navbar.jsx
+│   └── Loader.jsx
+│
+├── pages/
+│   ├── Home.jsx
+│   ├── Employees.jsx
+│   ├── EmployeeDetails.jsx
+│   ├── AddEmployee.jsx
+│   ├── EditEmployee.jsx
+│   └── NotFound.jsx
+│
+├── routes/
+│   └── router.jsx
+│
+├── services/
+│   └── employeeService.js
+│
+├── App.jsx
+└── index.js
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## REST APIs Used
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+| Method | Endpoint         | Description          |
+| ------ | ---------------- | -------------------- |
+| GET    | `/employees`     | Fetch all employees  |
+| GET    | `/employees/:id` | Fetch employee by ID |
+| POST   | `/employees`     | Create employee      |
+| PUT    | `/employees/:id` | Update employee      |
+| DELETE | `/employees/:id` | Delete employee      |
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Getting Started
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Clone the repository
 
-### Code Splitting
+```bash
+git clone <your-repository-url>
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Install dependencies
 
-### Analyzing the Bundle Size
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### Start React application
 
-### Making a Progressive Web App
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### Start JSON Server
 
-### Advanced Configuration
+```bash
+npm run server
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+The backend will run at:
 
-### Deployment
+```
+http://localhost:3001
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+The React application will run at:
 
-### `npm run build` fails to minify
+```
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## What I Learned
+
+During this project I implemented and practiced:
+
+- React Router
+- Layout Routes
+- Nested Routes
+- Dynamic Routes
+- Route Parameters (`useParams`)
+- Programmatic Navigation (`useNavigate`)
+- CRUD Operations
+- REST APIs
+- JSON Server
+- Service Layer Architecture
+- Controlled Forms
+- React Hooks
+- Loading & Error Handling
+- Derived State
+- Component Composition
+- Project Folder Structure
+
+---
+
+## Future Improvements
+
+- Search Employees
+- Filter by Department
+- Pagination
+- Authentication
+- Form Validation
+- Toast Notifications
+- Reusable Employee Form Component
+
+---
+
+## License
+
+This project is created for learning purposes and portfolio demonstration.
